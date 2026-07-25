@@ -8,9 +8,15 @@ This repository contains solutions to the **Road to SDET - Batch 18** TypeScript
 
 ## 1. Difference Between Maximum and Second Maximum
 
-Find the difference between the maximum and second maximum values of an array.
+Given an array of numbers:
 
-**Expected Output**
+```typescript
+const numbers: number[] = [11, 7, 2, 15, 6];
+```
+
+Write a TypeScript program to find the difference between the maximum value and the second maximum value.
+
+**Expected Output:**
 
 ```
 4
