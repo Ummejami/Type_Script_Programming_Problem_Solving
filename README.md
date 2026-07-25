@@ -1,6 +1,6 @@
 # TypeScript Programming Problem Solving
 
-This repository contains solutions to the **Road to SDET - Batch 18** TypeScript Programming assignment. All programs were developed using **TypeScript** in **Visual Studio Code**.
+This repository contains solutions to the TypeScript Programming assignment. All programs were developed using **TypeScript** in **Visual Studio Code**.
 
 ---
 
@@ -458,8 +458,4 @@ node_modules/
 
 ---
 
-# Author
 
-**Umme Jami**
-
-Road to SDET - Batch 18
