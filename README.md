@@ -5,7 +5,6 @@ This repository contains solutions to the **Road to SDET - Batch 18** TypeScript
 ---
 
 # Assignment Questions
-
 ## 1. Difference Between Maximum and Second Maximum
 
 Given an array of numbers:
@@ -26,9 +25,15 @@ Write a TypeScript program to find the difference between the maximum value and 
 
 ## 2. Sum of Prime Numbers
 
-Calculate the sum of all prime numbers in an array.
+Given an array of numbers:
 
-**Expected Output**
+```typescript
+const numbers: number[] = [11, 15, 2, 7, 6];
+```
+
+Write a TypeScript program to calculate the sum of all prime numbers in the array.
+
+**Expected Output:**
 
 ```
 20
@@ -38,9 +43,15 @@ Calculate the sum of all prime numbers in an array.
 
 ## 3. Sum of Unique Elements After Removing Duplicates
 
-Remove duplicate values from an array and calculate the sum of unique elements.
+Given an array with duplicate values:
 
-**Expected Output**
+```typescript
+const numbers: number[] = [11, 7, 7, 11, 2, 15, 6, 6];
+```
+
+Write a TypeScript program to remove duplicate values and calculate the sum of the unique elements.
+
+**Expected Output:**
 
 ```
 41
@@ -50,13 +61,19 @@ Remove duplicate values from an array and calculate the sum of unique elements.
 
 ## 4. Find the Missing Number
 
-Find the missing number using the formula:
+Given an array of numbers:
+
+```typescript
+const numbers: number[] = [0, 1, 2, 4, 5];
+```
+
+Write a TypeScript program to find the missing number using the formula:
 
 ```
 n * (n + 1) / 2 - sumOfArray
 ```
 
-**Expected Output**
+**Expected Output:**
 
 ```
 3
@@ -66,9 +83,15 @@ n * (n + 1) / 2 - sumOfArray
 
 ## 5. Count Occurrence of Each Number
 
-Count the occurrence of each number in an array.
+Given an array with repeating numbers:
 
-**Expected Output**
+```typescript
+const numbers: number[] = [1, 2, 2, 3, 3, 3, 4, 4, 4, 4];
+```
+
+Write a TypeScript program to count the occurrence of each number.
+
+**Expected Output:**
 
 ```
 1: 1
@@ -81,9 +104,15 @@ Count the occurrence of each number in an array.
 
 ## 6. Return Repetitive Elements
 
-Return only the elements that appear more than once.
+Given an array of numbers:
 
-**Expected Output**
+```typescript
+const numbers: number[] = [1, 2, 3, 4, 4, 5, 6, 6, 7];
+```
+
+Write a TypeScript program to return only the elements that appear more than once.
+
+**Expected Output:**
 
 ```
 [4, 6]
@@ -93,9 +122,15 @@ Return only the elements that appear more than once.
 
 ## 7. Print Unique Characters from a String
 
-Print all unique characters and count the total number of unique characters.
+Given a string:
 
-**Expected Output**
+```typescript
+const text: string = "abcaabbcc";
+```
+
+Write a TypeScript program to print all unique characters and count the total number of unique characters.
+
+**Expected Output:**
 
 ```
 Unique characters: a, b, c
@@ -106,18 +141,18 @@ Total unique characters: 3
 
 ## 8. Print All Permutations of a String
 
-Generate all possible permutations of a string.
+Given a string:
 
-**Expected Output**
+```typescript
+const text: string = "cat";
+```
+
+Write a TypeScript program to print all possible permutations of the string and count the total number of permutations.
+
+**Expected Output:**
 
 ```
-cat
-cta
-act
-atc
-tac
-tca
-
+Permutations: cat, cta, act, atc, tac, tca
 Total permutations: 6
 ```
 
@@ -125,14 +160,20 @@ Total permutations: 6
 
 ## 9. Generate a Random Password
 
-Generate a random password containing:
+Write a TypeScript program to generate a random password with the following rules:
 
-- At least one uppercase letter
-- At least one lowercase letter
-- At least one digit
-- At least one special character
+```typescript
+const passwordLength: number = 8;
+```
 
-**Example Output**
+The password must contain at least:
+
+- one uppercase letter
+- one lowercase letter
+- one numeric digit
+- one special character
+
+**Example Output:**
 
 ```
 A9@hjs7K
@@ -142,9 +183,15 @@ A9@hjs7K
 
 ## 10. Remove All Special Characters
 
-Remove all special characters from a string.
+Given a string:
 
-**Expected Output**
+```typescript
+const text: string = "s@atur!day";
+```
+
+Write a TypeScript program to remove all special characters from the string.
+
+**Expected Output:**
 
 ```
 saturday
@@ -154,9 +201,15 @@ saturday
 
 ## 11. Remove All Vowels from a String
 
-Remove all vowels from a string.
+Given a string:
 
-**Expected Output**
+```typescript
+const text: string = "I am a SQA Engineer";
+```
+
+Write a TypeScript program to remove all vowels from the string.
+
+**Expected Output:**
 
 ```
 m sq ngnr
@@ -166,15 +219,32 @@ m sq ngnr
 
 ## 12. Check Valid Binary Number
 
-Check whether a string is a valid binary number.
+Write a TypeScript program to check whether a given string is a valid binary number.
 
-**Expected Output**
+A valid binary number should contain only:
+
+- 0
+- 1
+
+### Example 1:
+
+```typescript
+const binary: string = "1001";
+```
+
+**Expected Output:**
 
 ```
 true
 ```
 
-or
+### Example 2:
+
+```typescript
+const binary: string = "2001";
+```
+
+**Expected Output:**
 
 ```
 false
@@ -184,9 +254,16 @@ false
 
 ## 13. Extract Digits and Calculate Discounted Total
 
-Extract numeric values from a paragraph and calculate the discounted total.
+Given a paragraph:
 
-**Expected Output**
+```typescript
+const paragraph: string =
+  "A Core i7 laptop price is 85000 tk and a gaming mouse price is 2500 tk. If I buy the laptop and 1 piece of mouse, what will be my total cost after giving 15% discount?";
+```
+
+Write a TypeScript program to extract the necessary numeric values from the paragraph and calculate the final cost after applying the discount.
+
+**Expected Output:**
 
 ```
 74375 tk
@@ -196,9 +273,21 @@ Extract numeric values from a paragraph and calculate the discounted total.
 
 ## 14. Currency Note Breakdown
 
-Break an amount into the minimum number of currency notes.
+Given an amount:
 
-**Expected Output**
+```typescript
+const amount: number = 546;
+```
+
+Available currency notes are:
+
+```typescript
+const notes: number[] = [1000, 500, 200, 100, 50, 20, 10, 5, 2, 1];
+```
+
+Write a TypeScript program to break down the amount into the minimum number of currency notes.
+
+**Expected Output:**
 
 ```
 500 x 1
@@ -211,16 +300,26 @@ Break an amount into the minimum number of currency notes.
 
 ## 15. Find 5-Mark and 10-Mark Questions
 
-Find the number of 5-mark and 10-mark questions required to make exactly 100 marks.
+A question paper has total:
 
-**Expected Output**
+```typescript
+const totalQuestions: number = 15;
+const totalMarks: number = 100;
+```
+
+Each question can be either:
+
+- 5 marks
+- 10 marks
+
+Write a TypeScript program to find how many 5-mark questions and how many 10-mark questions are needed to make exactly 100 marks.
+
+**Expected Output:**
 
 ```
 5-mark questions: 10
 10-mark questions: 5
 ```
-
----
 
 # Project Structure
 
